@@ -7,7 +7,7 @@ name = "deploy-agent-e2e"
 provider = "generic"
 
 [process.web]
-command = ["./deploy-agent-e2e"]
+command = ["sh", "-c", "exec ./deploy-agent-e2e"]
 
 [process.web.health]
 path = "/health"
