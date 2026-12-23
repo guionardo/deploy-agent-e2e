@@ -1,0 +1,13 @@
+schema-version = 1
+
+[application]
+name = "deploy-agent-e2e"
+
+[runtime]
+provider = "generic"
+
+[process.web]
+command = ["./deploy-agent-e2e"]
+
+[process.web.health]
+path = "/health"
